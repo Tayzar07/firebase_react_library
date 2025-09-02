@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@theme {
+    --color-primary:  rgb(127, 20, 204) ; 
+    --color-dbg : #05061B ;
+    --color-dcard : #070E27 ;
+  }
+
+html{
+  overflow-y: scroll;
+}
